@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados brutos e base DuckDB local
+data/raw/*
+!data/raw/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Artefactos do dbt
+olist_analytics/target/
+olist_analytics/dbt_packages/
+olist_analytics/logs/
